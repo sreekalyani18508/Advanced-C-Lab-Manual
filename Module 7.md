@@ -197,7 +197,7 @@ Output:
 
 //paste your output here
 
-
+<image width="765" height="495" alt="image" src="https://github.com/user-attachments/assets/712a0616-c679-4449-b082-5bdaf2fd027a" />
 
 
 
